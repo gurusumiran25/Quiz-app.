@@ -98,7 +98,7 @@ Run these commands from `QuizApplication/`:
     ./mvnw test
     ./mvnw package
 
-On Windows PowerShell, use `.mmvnw.cmd test` and `.mmvnw.cmd package`.
+On Windows PowerShell, use `.\mvnw.cmd test` and `.\mvnw.cmd package`.
 
 The repository currently contains a Spring application context-load test. This is only a basic startup test; it does not establish controller, repository, security, or end-to-end correctness. A PostgreSQL configuration is required for a successful application context run unless a test database is configured.
 
